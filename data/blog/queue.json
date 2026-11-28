@@ -4453,40 +4453,6 @@
       }
     },
     {
-      "problemKey": "leetcode:3227",
-      "post": {
-        "slug": "find-missing-and-repeated-values-solution-notes",
-        "title": "Find Missing and Repeated Values: Pattern and Complexity Walkthrough",
-        "excerpt": "A concise walkthrough for Find Missing and Repeated Values with clear approach, complexity, and multi-language implementation templates.",
-        "publishedAt": "",
-        "readTimeMinutes": 3,
-        "categories": [
-          "algorithms",
-          "leetcode"
-        ],
-        "sourcePlatform": "leetcode",
-        "sourceTitle": "Find Missing and Repeated Values",
-        "sourceUrl": "https://leetcode.com/problems/find-missing-and-repeated-values/",
-        "difficulty": "Easy",
-        "problemInMyWords": "In my own words, this problem asks me to solve Find Missing and Repeated Values with a correct and efficient strategy while handling edge cases cleanly.",
-        "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion.",
-        "complexity": {
-          "time": "O(n)",
-          "space": "O(n)"
-        },
-        "keyPoints": [
-          "Clarify constraints and expected output before coding.",
-          "Pick a data structure that minimizes repeated computation.",
-          "Validate with edge cases and explain complexity tradeoffs."
-        ],
-        "implementations": {
-          "typescript": "// TypeScript template for Find Missing and Repeated Values\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-          "python": "# Python template for Find Missing and Repeated Values\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-          "cpp": "// C++ template for Find Missing and Repeated Values\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
-        }
-      }
-    },
-    {
       "problemKey": "leetcode:1776",
       "post": {
         "slug": "minimum-operations-to-reduce-x-to-zero-solution-notes",
