@@ -274,40 +274,6 @@
       }
     },
     {
-      "problemKey": "leetcode:2012",
-      "post": {
-        "slug": "process-tasks-using-servers-solution-notes",
-        "title": "Process Tasks Using Servers: Pattern and Complexity Walkthrough",
-        "excerpt": "A concise walkthrough for Process Tasks Using Servers with clear approach, complexity, and multi-language implementation templates.",
-        "publishedAt": "",
-        "readTimeMinutes": 3,
-        "categories": [
-          "algorithms",
-          "leetcode"
-        ],
-        "sourcePlatform": "leetcode",
-        "sourceTitle": "Process Tasks Using Servers",
-        "sourceUrl": "https://leetcode.com/problems/process-tasks-using-servers/",
-        "difficulty": "Medium",
-        "problemInMyWords": "In my own words, this problem asks me to solve Process Tasks Using Servers with a correct and efficient strategy while handling edge cases cleanly.",
-        "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion.",
-        "complexity": {
-          "time": "O(n)",
-          "space": "O(n)"
-        },
-        "keyPoints": [
-          "Clarify constraints and expected output before coding.",
-          "Pick a data structure that minimizes repeated computation.",
-          "Validate with edge cases and explain complexity tradeoffs."
-        ],
-        "implementations": {
-          "typescript": "// TypeScript template for Process Tasks Using Servers\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-          "python": "# Python template for Process Tasks Using Servers\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-          "cpp": "// C++ template for Process Tasks Using Servers\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
-        }
-      }
-    },
-    {
       "problemKey": "leetcode:375",
       "post": {
         "slug": "guess-number-higher-or-lower-ii-solution-notes",
