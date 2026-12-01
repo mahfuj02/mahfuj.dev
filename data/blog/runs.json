@@ -2238,27 +2238,34 @@
       "stage": 1,
       "commitsToday": 1,
       "updatedAt": "2026-11-30T21:28:37.282Z"
+    },
+    "2026-12-01": {
+      "problemKey": "leetcode:699",
+      "slug": "falling-squares-solution-notes",
+      "sourceTitle": "Falling Squares",
+      "stage": 1,
+      "commitsToday": 1,
+      "updatedAt": "2026-12-01T16:02:11.669Z"
     }
   },
   "activeDraft": {
-    "date": "2026-11-30",
-    "problemKey": "leetcode:3217",
+    "date": "2026-12-01",
+    "problemKey": "leetcode:699",
     "post": {
-      "slug": "number-of-possible-sets-of-closing-branches-solution-notes",
-      "title": "Number of Possible Sets of Closing Branches: Pattern and Complexity Walkthrough",
-      "excerpt": "A concise walkthrough for Number of Possible Sets of Closing Branches with clear approach, complexity, and multi-language implementation templates.",
+      "slug": "falling-squares-solution-notes",
+      "title": "Falling Squares: Pattern and Complexity Walkthrough",
+      "excerpt": "A concise walkthrough for Falling Squares with clear approach, complexity, and multi-language implementation templates.",
       "publishedAt": "",
       "readTimeMinutes": 3,
       "categories": [
         "algorithms",
-        "leetcode",
-        "data-structures"
+        "leetcode"
       ],
       "sourcePlatform": "leetcode",
-      "sourceTitle": "Number of Possible Sets of Closing Branches",
-      "sourceUrl": "https://leetcode.com/problems/number-of-possible-sets-of-closing-branches/",
+      "sourceTitle": "Falling Squares",
+      "sourceUrl": "https://leetcode.com/problems/falling-squares/",
       "difficulty": "Hard",
-      "problemInMyWords": "In my own words, this problem asks me to solve Number of Possible Sets of Closing Branches with a correct and efficient strategy while handling edge cases cleanly.",
+      "problemInMyWords": "In my own words, this problem asks me to solve Falling Squares with a correct and efficient strategy while handling edge cases cleanly.",
       "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion. I also note one brute-force baseline first, then explain the optimized path.",
       "complexity": {
         "time": "O(n)",
@@ -2271,9 +2278,9 @@
         "Start from a baseline idea and clearly explain why optimization is needed."
       ],
       "implementations": {
-        "typescript": "// TypeScript template for Number of Possible Sets of Closing Branches\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-        "python": "# Python template for Number of Possible Sets of Closing Branches\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-        "cpp": "// C++ template for Number of Possible Sets of Closing Branches\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
+        "typescript": "// TypeScript template for Falling Squares\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
+        "python": "# Python template for Falling Squares\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
+        "cpp": "// C++ template for Falling Squares\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
       }
     }
   }
