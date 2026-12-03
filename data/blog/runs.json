@@ -2254,27 +2254,34 @@
       "stage": 1,
       "commitsToday": 1,
       "updatedAt": "2026-12-02T13:52:05.064Z"
+    },
+    "2026-12-03": {
+      "problemKey": "leetcode:3891",
+      "slug": "find-category-recommendation-pairs-solution-notes",
+      "sourceTitle": "Find Category Recommendation Pairs",
+      "stage": 1,
+      "commitsToday": 1,
+      "updatedAt": "2026-12-03T18:08:41.583Z"
     }
   },
   "activeDraft": {
-    "date": "2026-12-02",
-    "problemKey": "leetcode:53",
+    "date": "2026-12-03",
+    "problemKey": "leetcode:3891",
     "post": {
-      "slug": "maximum-subarray-solution-notes",
-      "title": "Maximum Subarray: Pattern and Complexity Walkthrough",
-      "excerpt": "A concise walkthrough for Maximum Subarray with clear approach, complexity, and multi-language implementation templates.",
+      "slug": "find-category-recommendation-pairs-solution-notes",
+      "title": "Find Category Recommendation Pairs: Pattern and Complexity Walkthrough",
+      "excerpt": "A concise walkthrough for Find Category Recommendation Pairs with clear approach, complexity, and multi-language implementation templates.",
       "publishedAt": "",
       "readTimeMinutes": 3,
       "categories": [
         "algorithms",
-        "leetcode",
-        "data-structures"
+        "leetcode"
       ],
       "sourcePlatform": "leetcode",
-      "sourceTitle": "Maximum Subarray",
-      "sourceUrl": "https://leetcode.com/problems/maximum-subarray/",
-      "difficulty": "Medium",
-      "problemInMyWords": "In my own words, this problem asks me to solve Maximum Subarray with a correct and efficient strategy while handling edge cases cleanly.",
+      "sourceTitle": "Find Category Recommendation Pairs",
+      "sourceUrl": "https://leetcode.com/problems/find-category-recommendation-pairs/",
+      "difficulty": "Hard",
+      "problemInMyWords": "In my own words, this problem asks me to solve Find Category Recommendation Pairs with a correct and efficient strategy while handling edge cases cleanly.",
       "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion. I also note one brute-force baseline first, then explain the optimized path.",
       "complexity": {
         "time": "O(n)",
@@ -2287,9 +2294,9 @@
         "Start from a baseline idea and clearly explain why optimization is needed."
       ],
       "implementations": {
-        "typescript": "// TypeScript template for Maximum Subarray\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-        "python": "# Python template for Maximum Subarray\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-        "cpp": "// C++ template for Maximum Subarray\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
+        "typescript": "// TypeScript template for Find Category Recommendation Pairs\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
+        "python": "# Python template for Find Category Recommendation Pairs\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
+        "cpp": "// C++ template for Find Category Recommendation Pairs\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
       }
     }
   }

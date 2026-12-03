@@ -5374,40 +5374,6 @@
       }
     },
     {
-      "problemKey": "leetcode:3891",
-      "post": {
-        "slug": "find-category-recommendation-pairs-solution-notes",
-        "title": "Find Category Recommendation Pairs: Pattern and Complexity Walkthrough",
-        "excerpt": "A concise walkthrough for Find Category Recommendation Pairs with clear approach, complexity, and multi-language implementation templates.",
-        "publishedAt": "",
-        "readTimeMinutes": 3,
-        "categories": [
-          "algorithms",
-          "leetcode"
-        ],
-        "sourcePlatform": "leetcode",
-        "sourceTitle": "Find Category Recommendation Pairs",
-        "sourceUrl": "https://leetcode.com/problems/find-category-recommendation-pairs/",
-        "difficulty": "Hard",
-        "problemInMyWords": "In my own words, this problem asks me to solve Find Category Recommendation Pairs with a correct and efficient strategy while handling edge cases cleanly.",
-        "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion.",
-        "complexity": {
-          "time": "O(n)",
-          "space": "O(n)"
-        },
-        "keyPoints": [
-          "Clarify constraints and expected output before coding.",
-          "Pick a data structure that minimizes repeated computation.",
-          "Validate with edge cases and explain complexity tradeoffs."
-        ],
-        "implementations": {
-          "typescript": "// TypeScript template for Find Category Recommendation Pairs\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-          "python": "# Python template for Find Category Recommendation Pairs\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-          "cpp": "// C++ template for Find Category Recommendation Pairs\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
-        }
-      }
-    },
-    {
       "problemKey": "leetcode:3501",
       "post": {
         "slug": "delete-nodes-from-linked-list-present-in-array-solution-notes",
