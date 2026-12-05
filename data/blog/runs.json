@@ -2275,9 +2275,9 @@
       "problemKey": "leetcode:378",
       "slug": "kth-smallest-element-in-a-sorted-matrix-solution-notes",
       "sourceTitle": "Kth Smallest Element in a Sorted Matrix",
-      "stage": 1,
-      "commitsToday": 1,
-      "updatedAt": "2026-12-05T07:43:07.461Z"
+      "stage": 2,
+      "commitsToday": 2,
+      "updatedAt": "2026-12-05T17:12:35.719Z"
     }
   },
   "activeDraft": {
@@ -2297,17 +2297,18 @@
       "sourceTitle": "Kth Smallest Element in a Sorted Matrix",
       "sourceUrl": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/",
       "difficulty": "Medium",
-      "problemInMyWords": "In my own words, this problem asks me to solve Kth Smallest Element in a Sorted Matrix with a correct and efficient strategy while handling edge cases cleanly.",
+      "problemInMyWords": "In my own words, this problem asks me to solve Kth Smallest Element in a Sorted Matrix with a correct and efficient strategy while handling edge cases cleanly. I explicitly restate input-output intent to avoid ambiguity before coding.",
       "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion. I also note one brute-force baseline first, then explain the optimized path.",
       "complexity": {
         "time": "O(n)",
-        "space": "O(n)"
+        "space": "O(n) (can vary with chosen structure)"
       },
       "keyPoints": [
         "Clarify constraints and expected output before coding.",
         "Pick a data structure that minimizes repeated computation.",
         "Validate with edge cases and explain complexity tradeoffs.",
-        "Start from a baseline idea and clearly explain why optimization is needed."
+        "Start from a baseline idea and clearly explain why optimization is needed.",
+        "Call out tradeoffs and memory behavior in addition to time complexity."
       ],
       "implementations": {
         "typescript": "// TypeScript template for Kth Smallest Element in a Sorted Matrix\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
