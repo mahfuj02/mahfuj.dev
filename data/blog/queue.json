@@ -1306,40 +1306,6 @@
       }
     },
     {
-      "problemKey": "leetcode:3808",
-      "post": {
-        "slug": "longest-palindrome-after-substring-concatenation-ii-solution-notes",
-        "title": "Longest Palindrome After Substring Concatenation II: Pattern and Complexity Walkthrough",
-        "excerpt": "A concise walkthrough for Longest Palindrome After Substring Concatenation II with clear approach, complexity, and multi-language implementation templates.",
-        "publishedAt": "",
-        "readTimeMinutes": 3,
-        "categories": [
-          "algorithms",
-          "leetcode"
-        ],
-        "sourcePlatform": "leetcode",
-        "sourceTitle": "Longest Palindrome After Substring Concatenation II",
-        "sourceUrl": "https://leetcode.com/problems/longest-palindrome-after-substring-concatenation-ii/",
-        "difficulty": "Hard",
-        "problemInMyWords": "In my own words, this problem asks me to solve Longest Palindrome After Substring Concatenation II with a correct and efficient strategy while handling edge cases cleanly.",
-        "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion.",
-        "complexity": {
-          "time": "O(n)",
-          "space": "O(n)"
-        },
-        "keyPoints": [
-          "Clarify constraints and expected output before coding.",
-          "Pick a data structure that minimizes repeated computation.",
-          "Validate with edge cases and explain complexity tradeoffs."
-        ],
-        "implementations": {
-          "typescript": "// TypeScript template for Longest Palindrome After Substring Concatenation II\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-          "python": "# Python template for Longest Palindrome After Substring Concatenation II\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-          "cpp": "// C++ template for Longest Palindrome After Substring Concatenation II\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
-        }
-      }
-    },
-    {
       "problemKey": "leetcode:2813",
       "post": {
         "slug": "to-be-or-not-to-be-solution-notes",

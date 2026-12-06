@@ -2278,15 +2278,23 @@
       "stage": 2,
       "commitsToday": 2,
       "updatedAt": "2026-12-05T17:12:35.719Z"
+    },
+    "2026-12-06": {
+      "problemKey": "leetcode:3808",
+      "slug": "longest-palindrome-after-substring-concatenation-ii-solution-notes",
+      "sourceTitle": "Longest Palindrome After Substring Concatenation II",
+      "stage": 1,
+      "commitsToday": 1,
+      "updatedAt": "2026-12-06T13:28:31.980Z"
     }
   },
   "activeDraft": {
-    "date": "2026-12-05",
-    "problemKey": "leetcode:378",
+    "date": "2026-12-06",
+    "problemKey": "leetcode:3808",
     "post": {
-      "slug": "kth-smallest-element-in-a-sorted-matrix-solution-notes",
-      "title": "Kth Smallest Element in a Sorted Matrix: Pattern and Complexity Walkthrough",
-      "excerpt": "A concise walkthrough for Kth Smallest Element in a Sorted Matrix with clear approach, complexity, and multi-language implementation templates.",
+      "slug": "longest-palindrome-after-substring-concatenation-ii-solution-notes",
+      "title": "Longest Palindrome After Substring Concatenation II: Pattern and Complexity Walkthrough",
+      "excerpt": "A concise walkthrough for Longest Palindrome After Substring Concatenation II with clear approach, complexity, and multi-language implementation templates.",
       "publishedAt": "",
       "readTimeMinutes": 3,
       "categories": [
@@ -2294,26 +2302,25 @@
         "leetcode"
       ],
       "sourcePlatform": "leetcode",
-      "sourceTitle": "Kth Smallest Element in a Sorted Matrix",
-      "sourceUrl": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/",
-      "difficulty": "Medium",
-      "problemInMyWords": "In my own words, this problem asks me to solve Kth Smallest Element in a Sorted Matrix with a correct and efficient strategy while handling edge cases cleanly. I explicitly restate input-output intent to avoid ambiguity before coding.",
+      "sourceTitle": "Longest Palindrome After Substring Concatenation II",
+      "sourceUrl": "https://leetcode.com/problems/longest-palindrome-after-substring-concatenation-ii/",
+      "difficulty": "Hard",
+      "problemInMyWords": "In my own words, this problem asks me to solve Longest Palindrome After Substring Concatenation II with a correct and efficient strategy while handling edge cases cleanly.",
       "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion. I also note one brute-force baseline first, then explain the optimized path.",
       "complexity": {
         "time": "O(n)",
-        "space": "O(n) (can vary with chosen structure)"
+        "space": "O(n)"
       },
       "keyPoints": [
         "Clarify constraints and expected output before coding.",
         "Pick a data structure that minimizes repeated computation.",
         "Validate with edge cases and explain complexity tradeoffs.",
-        "Start from a baseline idea and clearly explain why optimization is needed.",
-        "Call out tradeoffs and memory behavior in addition to time complexity."
+        "Start from a baseline idea and clearly explain why optimization is needed."
       ],
       "implementations": {
-        "typescript": "// TypeScript template for Kth Smallest Element in a Sorted Matrix\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-        "python": "# Python template for Kth Smallest Element in a Sorted Matrix\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-        "cpp": "// C++ template for Kth Smallest Element in a Sorted Matrix\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
+        "typescript": "// TypeScript template for Longest Palindrome After Substring Concatenation II\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
+        "python": "# Python template for Longest Palindrome After Substring Concatenation II\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
+        "cpp": "// C++ template for Longest Palindrome After Substring Concatenation II\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
       }
     }
   }
