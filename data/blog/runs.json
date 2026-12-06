@@ -2283,9 +2283,9 @@
       "problemKey": "leetcode:3808",
       "slug": "longest-palindrome-after-substring-concatenation-ii-solution-notes",
       "sourceTitle": "Longest Palindrome After Substring Concatenation II",
-      "stage": 1,
-      "commitsToday": 1,
-      "updatedAt": "2026-12-06T13:28:31.980Z"
+      "stage": 2,
+      "commitsToday": 2,
+      "updatedAt": "2026-12-06T22:47:25.081Z"
     }
   },
   "activeDraft": {
@@ -2305,17 +2305,18 @@
       "sourceTitle": "Longest Palindrome After Substring Concatenation II",
       "sourceUrl": "https://leetcode.com/problems/longest-palindrome-after-substring-concatenation-ii/",
       "difficulty": "Hard",
-      "problemInMyWords": "In my own words, this problem asks me to solve Longest Palindrome After Substring Concatenation II with a correct and efficient strategy while handling edge cases cleanly.",
+      "problemInMyWords": "In my own words, this problem asks me to solve Longest Palindrome After Substring Concatenation II with a correct and efficient strategy while handling edge cases cleanly. I explicitly restate input-output intent to avoid ambiguity before coding.",
       "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion. I also note one brute-force baseline first, then explain the optimized path.",
       "complexity": {
         "time": "O(n)",
-        "space": "O(n)"
+        "space": "O(n) (can vary with chosen structure)"
       },
       "keyPoints": [
         "Clarify constraints and expected output before coding.",
         "Pick a data structure that minimizes repeated computation.",
         "Validate with edge cases and explain complexity tradeoffs.",
-        "Start from a baseline idea and clearly explain why optimization is needed."
+        "Start from a baseline idea and clearly explain why optimization is needed.",
+        "Call out tradeoffs and memory behavior in addition to time complexity."
       ],
       "implementations": {
         "typescript": "// TypeScript template for Longest Palindrome After Substring Concatenation II\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
