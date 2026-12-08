@@ -2294,43 +2294,49 @@
       "stage": 2,
       "commitsToday": 2,
       "updatedAt": "2026-12-07T21:51:44.380Z"
+    },
+    "2026-12-08": {
+      "problemKey": "leetcode:605",
+      "slug": "can-place-flowers-solution-notes",
+      "sourceTitle": "Can Place Flowers",
+      "stage": 1,
+      "commitsToday": 1,
+      "updatedAt": "2026-12-08T23:31:41.872Z"
     }
   },
   "activeDraft": {
-    "date": "2026-12-07",
-    "problemKey": "leetcode:1875",
+    "date": "2026-12-08",
+    "problemKey": "leetcode:605",
     "post": {
-      "slug": "tree-of-coprimes-solution-notes",
-      "title": "Tree of Coprimes: Pattern and Complexity Walkthrough",
-      "excerpt": "A concise walkthrough for Tree of Coprimes with clear approach, complexity, and multi-language implementation templates.",
+      "slug": "can-place-flowers-solution-notes",
+      "title": "Can Place Flowers: Pattern and Complexity Walkthrough",
+      "excerpt": "A concise walkthrough for Can Place Flowers with clear approach, complexity, and multi-language implementation templates.",
       "publishedAt": "",
       "readTimeMinutes": 3,
       "categories": [
         "algorithms",
-        "leetcode",
-        "data-structures"
+        "leetcode"
       ],
       "sourcePlatform": "leetcode",
-      "sourceTitle": "Tree of Coprimes",
-      "sourceUrl": "https://leetcode.com/problems/tree-of-coprimes/",
-      "difficulty": "Hard",
-      "problemInMyWords": "In my own words, this problem asks me to solve Tree of Coprimes with a correct and efficient strategy while handling edge cases cleanly. I explicitly restate input-output intent to avoid ambiguity before coding.",
+      "sourceTitle": "Can Place Flowers",
+      "sourceUrl": "https://leetcode.com/problems/can-place-flowers/",
+      "difficulty": "Easy",
+      "problemInMyWords": "In my own words, this problem asks me to solve Can Place Flowers with a correct and efficient strategy while handling edge cases cleanly.",
       "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion. I also note one brute-force baseline first, then explain the optimized path.",
       "complexity": {
         "time": "O(n)",
-        "space": "O(n) (can vary with chosen structure)"
+        "space": "O(n)"
       },
       "keyPoints": [
         "Clarify constraints and expected output before coding.",
         "Pick a data structure that minimizes repeated computation.",
         "Validate with edge cases and explain complexity tradeoffs.",
-        "Start from a baseline idea and clearly explain why optimization is needed.",
-        "Call out tradeoffs and memory behavior in addition to time complexity."
+        "Start from a baseline idea and clearly explain why optimization is needed."
       ],
       "implementations": {
-        "typescript": "// TypeScript template for Tree of Coprimes\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-        "python": "# Python template for Tree of Coprimes\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-        "cpp": "// C++ template for Tree of Coprimes\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
+        "typescript": "// TypeScript template for Can Place Flowers\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
+        "python": "# Python template for Can Place Flowers\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
+        "cpp": "// C++ template for Can Place Flowers\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
       }
     }
   }
