@@ -2302,15 +2302,23 @@
       "stage": 1,
       "commitsToday": 1,
       "updatedAt": "2026-12-08T23:31:41.872Z"
+    },
+    "2026-12-10": {
+      "problemKey": "leetcode:3993",
+      "slug": "transform-binary-string-using-subsequence-sort-solution-notes",
+      "sourceTitle": "Transform Binary String Using Subsequence Sort",
+      "stage": 1,
+      "commitsToday": 1,
+      "updatedAt": "2026-12-10T19:39:46.333Z"
     }
   },
   "activeDraft": {
-    "date": "2026-12-08",
-    "problemKey": "leetcode:605",
+    "date": "2026-12-10",
+    "problemKey": "leetcode:3993",
     "post": {
-      "slug": "can-place-flowers-solution-notes",
-      "title": "Can Place Flowers: Pattern and Complexity Walkthrough",
-      "excerpt": "A concise walkthrough for Can Place Flowers with clear approach, complexity, and multi-language implementation templates.",
+      "slug": "transform-binary-string-using-subsequence-sort-solution-notes",
+      "title": "Transform Binary String Using Subsequence Sort: Pattern and Complexity Walkthrough",
+      "excerpt": "A concise walkthrough for Transform Binary String Using Subsequence Sort with clear approach, complexity, and multi-language implementation templates.",
       "publishedAt": "",
       "readTimeMinutes": 3,
       "categories": [
@@ -2318,10 +2326,10 @@
         "leetcode"
       ],
       "sourcePlatform": "leetcode",
-      "sourceTitle": "Can Place Flowers",
-      "sourceUrl": "https://leetcode.com/problems/can-place-flowers/",
-      "difficulty": "Easy",
-      "problemInMyWords": "In my own words, this problem asks me to solve Can Place Flowers with a correct and efficient strategy while handling edge cases cleanly.",
+      "sourceTitle": "Transform Binary String Using Subsequence Sort",
+      "sourceUrl": "https://leetcode.com/problems/transform-binary-string-using-subsequence-sort/",
+      "difficulty": "Medium",
+      "problemInMyWords": "In my own words, this problem asks me to solve Transform Binary String Using Subsequence Sort with a correct and efficient strategy while handling edge cases cleanly.",
       "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion. I also note one brute-force baseline first, then explain the optimized path.",
       "complexity": {
         "time": "O(n)",
@@ -2334,9 +2342,9 @@
         "Start from a baseline idea and clearly explain why optimization is needed."
       ],
       "implementations": {
-        "typescript": "// TypeScript template for Can Place Flowers\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-        "python": "# Python template for Can Place Flowers\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-        "cpp": "// C++ template for Can Place Flowers\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
+        "typescript": "// TypeScript template for Transform Binary String Using Subsequence Sort\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
+        "python": "# Python template for Transform Binary String Using Subsequence Sort\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
+        "cpp": "// C++ template for Transform Binary String Using Subsequence Sort\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
       }
     }
   }
