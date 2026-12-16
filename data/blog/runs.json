@@ -2326,15 +2326,23 @@
       "stage": 1,
       "commitsToday": 1,
       "updatedAt": "2026-12-15T05:03:02.847Z"
+    },
+    "2026-12-16": {
+      "problemKey": "leetcode:196",
+      "slug": "delete-duplicate-emails-solution-notes",
+      "sourceTitle": "Delete Duplicate Emails",
+      "stage": 1,
+      "commitsToday": 1,
+      "updatedAt": "2026-12-16T15:23:11.643Z"
     }
   },
   "activeDraft": {
-    "date": "2026-12-15",
-    "problemKey": "leetcode:179",
+    "date": "2026-12-16",
+    "problemKey": "leetcode:196",
     "post": {
-      "slug": "largest-number-solution-notes",
-      "title": "Largest Number: Pattern and Complexity Walkthrough",
-      "excerpt": "A concise walkthrough for Largest Number with clear approach, complexity, and multi-language implementation templates.",
+      "slug": "delete-duplicate-emails-solution-notes",
+      "title": "Delete Duplicate Emails: Pattern and Complexity Walkthrough",
+      "excerpt": "A concise walkthrough for Delete Duplicate Emails with clear approach, complexity, and multi-language implementation templates.",
       "publishedAt": "",
       "readTimeMinutes": 3,
       "categories": [
@@ -2342,10 +2350,10 @@
         "leetcode"
       ],
       "sourcePlatform": "leetcode",
-      "sourceTitle": "Largest Number",
-      "sourceUrl": "https://leetcode.com/problems/largest-number/",
-      "difficulty": "Medium",
-      "problemInMyWords": "In my own words, this problem asks me to solve Largest Number with a correct and efficient strategy while handling edge cases cleanly.",
+      "sourceTitle": "Delete Duplicate Emails",
+      "sourceUrl": "https://leetcode.com/problems/delete-duplicate-emails/",
+      "difficulty": "Easy",
+      "problemInMyWords": "In my own words, this problem asks me to solve Delete Duplicate Emails with a correct and efficient strategy while handling edge cases cleanly.",
       "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion. I also note one brute-force baseline first, then explain the optimized path.",
       "complexity": {
         "time": "O(n)",
@@ -2358,9 +2366,9 @@
         "Start from a baseline idea and clearly explain why optimization is needed."
       ],
       "implementations": {
-        "typescript": "// TypeScript template for Largest Number\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-        "python": "# Python template for Largest Number\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-        "cpp": "// C++ template for Largest Number\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
+        "typescript": "// TypeScript template for Delete Duplicate Emails\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
+        "python": "# Python template for Delete Duplicate Emails\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
+        "cpp": "// C++ template for Delete Duplicate Emails\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
       }
     }
   }
