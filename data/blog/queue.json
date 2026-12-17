@@ -4622,41 +4622,6 @@
       }
     },
     {
-      "problemKey": "leetcode:1562",
-      "post": {
-        "slug": "people-whose-list-of-favorite-companies-is-not-a-subset-of-another-list-solution-notes",
-        "title": "People Whose List of Favorite Companies Is Not a Subset of Another List: Pattern and Complexity Walkthrough",
-        "excerpt": "A concise walkthrough for People Whose List of Favorite Companies Is Not a Subset of Another List with clear approach, complexity, and multi-language implementation templates.",
-        "publishedAt": "",
-        "readTimeMinutes": 3,
-        "categories": [
-          "algorithms",
-          "leetcode",
-          "data-structures"
-        ],
-        "sourcePlatform": "leetcode",
-        "sourceTitle": "People Whose List of Favorite Companies Is Not a Subset of Another List",
-        "sourceUrl": "https://leetcode.com/problems/people-whose-list-of-favorite-companies-is-not-a-subset-of-another-list/",
-        "difficulty": "Medium",
-        "problemInMyWords": "In my own words, this problem asks me to solve People Whose List of Favorite Companies Is Not a Subset of Another List with a correct and efficient strategy while handling edge cases cleanly.",
-        "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion.",
-        "complexity": {
-          "time": "O(n)",
-          "space": "O(n)"
-        },
-        "keyPoints": [
-          "Clarify constraints and expected output before coding.",
-          "Pick a data structure that minimizes repeated computation.",
-          "Validate with edge cases and explain complexity tradeoffs."
-        ],
-        "implementations": {
-          "typescript": "// TypeScript template for People Whose List of Favorite Companies Is Not a Subset of Another List\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-          "python": "# Python template for People Whose List of Favorite Companies Is Not a Subset of Another List\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-          "cpp": "// C++ template for People Whose List of Favorite Companies Is Not a Subset of Another List\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
-        }
-      }
-    },
-    {
       "problemKey": "leetcode:4367",
       "post": {
         "slug": "minimum-cost-path-with-at-most-k-turns-solution-notes",
