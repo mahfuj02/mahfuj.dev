@@ -2350,15 +2350,23 @@
       "stage": 1,
       "commitsToday": 1,
       "updatedAt": "2026-12-18T20:31:41.183Z"
+    },
+    "2026-12-19": {
+      "problemKey": "leetcode:2494",
+      "slug": "sum-of-prefix-scores-of-strings-solution-notes",
+      "sourceTitle": "Sum of Prefix Scores of Strings",
+      "stage": 1,
+      "commitsToday": 1,
+      "updatedAt": "2026-12-19T23:00:57.055Z"
     }
   },
   "activeDraft": {
-    "date": "2026-12-18",
-    "problemKey": "leetcode:3492",
+    "date": "2026-12-19",
+    "problemKey": "leetcode:2494",
     "post": {
-      "slug": "count-submatrices-with-equal-frequency-of-x-and-y-solution-notes",
-      "title": "Count Submatrices With Equal Frequency of X and Y: Pattern and Complexity Walkthrough",
-      "excerpt": "A concise walkthrough for Count Submatrices With Equal Frequency of X and Y with clear approach, complexity, and multi-language implementation templates.",
+      "slug": "sum-of-prefix-scores-of-strings-solution-notes",
+      "title": "Sum of Prefix Scores of Strings: Pattern and Complexity Walkthrough",
+      "excerpt": "A concise walkthrough for Sum of Prefix Scores of Strings with clear approach, complexity, and multi-language implementation templates.",
       "publishedAt": "",
       "readTimeMinutes": 3,
       "categories": [
@@ -2366,10 +2374,10 @@
         "leetcode"
       ],
       "sourcePlatform": "leetcode",
-      "sourceTitle": "Count Submatrices With Equal Frequency of X and Y",
-      "sourceUrl": "https://leetcode.com/problems/count-submatrices-with-equal-frequency-of-x-and-y/",
-      "difficulty": "Medium",
-      "problemInMyWords": "In my own words, this problem asks me to solve Count Submatrices With Equal Frequency of X and Y with a correct and efficient strategy while handling edge cases cleanly.",
+      "sourceTitle": "Sum of Prefix Scores of Strings",
+      "sourceUrl": "https://leetcode.com/problems/sum-of-prefix-scores-of-strings/",
+      "difficulty": "Hard",
+      "problemInMyWords": "In my own words, this problem asks me to solve Sum of Prefix Scores of Strings with a correct and efficient strategy while handling edge cases cleanly.",
       "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion. I also note one brute-force baseline first, then explain the optimized path.",
       "complexity": {
         "time": "O(n)",
@@ -2382,9 +2390,9 @@
         "Start from a baseline idea and clearly explain why optimization is needed."
       ],
       "implementations": {
-        "typescript": "// TypeScript template for Count Submatrices With Equal Frequency of X and Y\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-        "python": "# Python template for Count Submatrices With Equal Frequency of X and Y\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-        "cpp": "// C++ template for Count Submatrices With Equal Frequency of X and Y\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
+        "typescript": "// TypeScript template for Sum of Prefix Scores of Strings\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
+        "python": "# Python template for Sum of Prefix Scores of Strings\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
+        "cpp": "// C++ template for Sum of Prefix Scores of Strings\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
       }
     }
   }

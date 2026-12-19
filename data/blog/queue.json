@@ -3259,40 +3259,6 @@
       }
     },
     {
-      "problemKey": "leetcode:2494",
-      "post": {
-        "slug": "sum-of-prefix-scores-of-strings-solution-notes",
-        "title": "Sum of Prefix Scores of Strings: Pattern and Complexity Walkthrough",
-        "excerpt": "A concise walkthrough for Sum of Prefix Scores of Strings with clear approach, complexity, and multi-language implementation templates.",
-        "publishedAt": "",
-        "readTimeMinutes": 3,
-        "categories": [
-          "algorithms",
-          "leetcode"
-        ],
-        "sourcePlatform": "leetcode",
-        "sourceTitle": "Sum of Prefix Scores of Strings",
-        "sourceUrl": "https://leetcode.com/problems/sum-of-prefix-scores-of-strings/",
-        "difficulty": "Hard",
-        "problemInMyWords": "In my own words, this problem asks me to solve Sum of Prefix Scores of Strings with a correct and efficient strategy while handling edge cases cleanly.",
-        "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion.",
-        "complexity": {
-          "time": "O(n)",
-          "space": "O(n)"
-        },
-        "keyPoints": [
-          "Clarify constraints and expected output before coding.",
-          "Pick a data structure that minimizes repeated computation.",
-          "Validate with edge cases and explain complexity tradeoffs."
-        ],
-        "implementations": {
-          "typescript": "// TypeScript template for Sum of Prefix Scores of Strings\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-          "python": "# Python template for Sum of Prefix Scores of Strings\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-          "cpp": "// C++ template for Sum of Prefix Scores of Strings\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
-        }
-      }
-    },
-    {
       "problemKey": "leetcode:4149",
       "post": {
         "slug": "minimum-increase-to-maximize-special-indices-solution-notes",
