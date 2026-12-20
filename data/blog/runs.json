@@ -2363,9 +2363,9 @@
       "problemKey": "leetcode:2844",
       "slug": "sum-of-squares-of-special-elements-solution-notes",
       "sourceTitle": "Sum of Squares of Special Elements ",
-      "stage": 1,
-      "commitsToday": 1,
-      "updatedAt": "2026-12-20T14:31:38.595Z"
+      "stage": 2,
+      "commitsToday": 2,
+      "updatedAt": "2026-12-20T20:03:59.773Z"
     }
   },
   "activeDraft": {
@@ -2385,17 +2385,18 @@
       "sourceTitle": "Sum of Squares of Special Elements ",
       "sourceUrl": "https://leetcode.com/problems/sum-of-squares-of-special-elements/",
       "difficulty": "Easy",
-      "problemInMyWords": "In my own words, this problem asks me to solve Sum of Squares of Special Elements  with a correct and efficient strategy while handling edge cases cleanly.",
+      "problemInMyWords": "In my own words, this problem asks me to solve Sum of Squares of Special Elements  with a correct and efficient strategy while handling edge cases cleanly. I explicitly restate input-output intent to avoid ambiguity before coding.",
       "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion. I also note one brute-force baseline first, then explain the optimized path.",
       "complexity": {
         "time": "O(n)",
-        "space": "O(n)"
+        "space": "O(n) (can vary with chosen structure)"
       },
       "keyPoints": [
         "Clarify constraints and expected output before coding.",
         "Pick a data structure that minimizes repeated computation.",
         "Validate with edge cases and explain complexity tradeoffs.",
-        "Start from a baseline idea and clearly explain why optimization is needed."
+        "Start from a baseline idea and clearly explain why optimization is needed.",
+        "Call out tradeoffs and memory behavior in addition to time complexity."
       ],
       "implementations": {
         "typescript": "// TypeScript template for Sum of Squares of Special Elements \nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
