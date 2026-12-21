@@ -4350,40 +4350,6 @@
       }
     },
     {
-      "problemKey": "leetcode:3395",
-      "post": {
-        "slug": "minimum-length-of-anagram-concatenation-solution-notes",
-        "title": "Minimum Length of Anagram Concatenation: Pattern and Complexity Walkthrough",
-        "excerpt": "A concise walkthrough for Minimum Length of Anagram Concatenation with clear approach, complexity, and multi-language implementation templates.",
-        "publishedAt": "",
-        "readTimeMinutes": 3,
-        "categories": [
-          "algorithms",
-          "leetcode"
-        ],
-        "sourcePlatform": "leetcode",
-        "sourceTitle": "Minimum Length of Anagram Concatenation",
-        "sourceUrl": "https://leetcode.com/problems/minimum-length-of-anagram-concatenation/",
-        "difficulty": "Medium",
-        "problemInMyWords": "In my own words, this problem asks me to solve Minimum Length of Anagram Concatenation with a correct and efficient strategy while handling edge cases cleanly.",
-        "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion.",
-        "complexity": {
-          "time": "O(n)",
-          "space": "O(n)"
-        },
-        "keyPoints": [
-          "Clarify constraints and expected output before coding.",
-          "Pick a data structure that minimizes repeated computation.",
-          "Validate with edge cases and explain complexity tradeoffs."
-        ],
-        "implementations": {
-          "typescript": "// TypeScript template for Minimum Length of Anagram Concatenation\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-          "python": "# Python template for Minimum Length of Anagram Concatenation\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-          "cpp": "// C++ template for Minimum Length of Anagram Concatenation\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
-        }
-      }
-    },
-    {
       "problemKey": "leetcode:75",
       "post": {
         "slug": "sort-colors-solution-notes",
