@@ -2381,9 +2381,9 @@
       "problemKey": "leetcode:2813",
       "slug": "to-be-or-not-to-be-solution-notes",
       "sourceTitle": "To Be Or Not To Be",
-      "stage": 1,
-      "commitsToday": 1,
-      "updatedAt": "2026-12-23T00:28:15.669Z"
+      "stage": 2,
+      "commitsToday": 2,
+      "updatedAt": "2026-12-23T11:28:10.283Z"
     }
   },
   "activeDraft": {
@@ -2403,17 +2403,18 @@
       "sourceTitle": "To Be Or Not To Be",
       "sourceUrl": "https://leetcode.com/problems/to-be-or-not-to-be/",
       "difficulty": "Easy",
-      "problemInMyWords": "In my own words, this problem asks me to solve To Be Or Not To Be with a correct and efficient strategy while handling edge cases cleanly.",
+      "problemInMyWords": "In my own words, this problem asks me to solve To Be Or Not To Be with a correct and efficient strategy while handling edge cases cleanly. I explicitly restate input-output intent to avoid ambiguity before coding.",
       "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion. I also note one brute-force baseline first, then explain the optimized path.",
       "complexity": {
         "time": "O(n)",
-        "space": "O(n)"
+        "space": "O(n) (can vary with chosen structure)"
       },
       "keyPoints": [
         "Clarify constraints and expected output before coding.",
         "Pick a data structure that minimizes repeated computation.",
         "Validate with edge cases and explain complexity tradeoffs.",
-        "Start from a baseline idea and clearly explain why optimization is needed."
+        "Start from a baseline idea and clearly explain why optimization is needed.",
+        "Call out tradeoffs and memory behavior in addition to time complexity."
       ],
       "implementations": {
         "typescript": "// TypeScript template for To Be Or Not To Be\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
