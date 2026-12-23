@@ -2376,15 +2376,23 @@
       "stage": 1,
       "commitsToday": 1,
       "updatedAt": "2026-12-21T17:54:54.643Z"
+    },
+    "2026-12-23": {
+      "problemKey": "leetcode:2813",
+      "slug": "to-be-or-not-to-be-solution-notes",
+      "sourceTitle": "To Be Or Not To Be",
+      "stage": 1,
+      "commitsToday": 1,
+      "updatedAt": "2026-12-23T00:28:15.669Z"
     }
   },
   "activeDraft": {
-    "date": "2026-12-21",
-    "problemKey": "leetcode:3395",
+    "date": "2026-12-23",
+    "problemKey": "leetcode:2813",
     "post": {
-      "slug": "minimum-length-of-anagram-concatenation-solution-notes",
-      "title": "Minimum Length of Anagram Concatenation: Pattern and Complexity Walkthrough",
-      "excerpt": "A concise walkthrough for Minimum Length of Anagram Concatenation with clear approach, complexity, and multi-language implementation templates.",
+      "slug": "to-be-or-not-to-be-solution-notes",
+      "title": "To Be Or Not To Be: Pattern and Complexity Walkthrough",
+      "excerpt": "A concise walkthrough for To Be Or Not To Be with clear approach, complexity, and multi-language implementation templates.",
       "publishedAt": "",
       "readTimeMinutes": 3,
       "categories": [
@@ -2392,10 +2400,10 @@
         "leetcode"
       ],
       "sourcePlatform": "leetcode",
-      "sourceTitle": "Minimum Length of Anagram Concatenation",
-      "sourceUrl": "https://leetcode.com/problems/minimum-length-of-anagram-concatenation/",
-      "difficulty": "Medium",
-      "problemInMyWords": "In my own words, this problem asks me to solve Minimum Length of Anagram Concatenation with a correct and efficient strategy while handling edge cases cleanly.",
+      "sourceTitle": "To Be Or Not To Be",
+      "sourceUrl": "https://leetcode.com/problems/to-be-or-not-to-be/",
+      "difficulty": "Easy",
+      "problemInMyWords": "In my own words, this problem asks me to solve To Be Or Not To Be with a correct and efficient strategy while handling edge cases cleanly.",
       "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion. I also note one brute-force baseline first, then explain the optimized path.",
       "complexity": {
         "time": "O(n)",
@@ -2408,9 +2416,9 @@
         "Start from a baseline idea and clearly explain why optimization is needed."
       ],
       "implementations": {
-        "typescript": "// TypeScript template for Minimum Length of Anagram Concatenation\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-        "python": "# Python template for Minimum Length of Anagram Concatenation\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-        "cpp": "// C++ template for Minimum Length of Anagram Concatenation\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
+        "typescript": "// TypeScript template for To Be Or Not To Be\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
+        "python": "# Python template for To Be Or Not To Be\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
+        "cpp": "// C++ template for To Be Or Not To Be\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
       }
     }
   }

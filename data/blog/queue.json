@@ -1204,40 +1204,6 @@
       }
     },
     {
-      "problemKey": "leetcode:2813",
-      "post": {
-        "slug": "to-be-or-not-to-be-solution-notes",
-        "title": "To Be Or Not To Be: Pattern and Complexity Walkthrough",
-        "excerpt": "A concise walkthrough for To Be Or Not To Be with clear approach, complexity, and multi-language implementation templates.",
-        "publishedAt": "",
-        "readTimeMinutes": 3,
-        "categories": [
-          "algorithms",
-          "leetcode"
-        ],
-        "sourcePlatform": "leetcode",
-        "sourceTitle": "To Be Or Not To Be",
-        "sourceUrl": "https://leetcode.com/problems/to-be-or-not-to-be/",
-        "difficulty": "Easy",
-        "problemInMyWords": "In my own words, this problem asks me to solve To Be Or Not To Be with a correct and efficient strategy while handling edge cases cleanly.",
-        "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion.",
-        "complexity": {
-          "time": "O(n)",
-          "space": "O(n)"
-        },
-        "keyPoints": [
-          "Clarify constraints and expected output before coding.",
-          "Pick a data structure that minimizes repeated computation.",
-          "Validate with edge cases and explain complexity tradeoffs."
-        ],
-        "implementations": {
-          "typescript": "// TypeScript template for To Be Or Not To Be\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-          "python": "# Python template for To Be Or Not To Be\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-          "cpp": "// C++ template for To Be Or Not To Be\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
-        }
-      }
-    },
-    {
       "problemKey": "leetcode:2121",
       "post": {
         "slug": "find-if-path-exists-in-graph-solution-notes",
