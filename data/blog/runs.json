@@ -2394,15 +2394,23 @@
       "stage": 2,
       "commitsToday": 2,
       "updatedAt": "2026-12-24T18:43:49.637Z"
+    },
+    "2026-12-25": {
+      "problemKey": "leetcode:375",
+      "slug": "guess-number-higher-or-lower-ii-solution-notes",
+      "sourceTitle": "Guess Number Higher or Lower II",
+      "stage": 1,
+      "commitsToday": 1,
+      "updatedAt": "2026-12-25T15:42:53.272Z"
     }
   },
   "activeDraft": {
-    "date": "2026-12-24",
-    "problemKey": "leetcode:2630",
+    "date": "2026-12-25",
+    "problemKey": "leetcode:375",
     "post": {
-      "slug": "alternating-digit-sum-solution-notes",
-      "title": "Alternating Digit Sum: Pattern and Complexity Walkthrough",
-      "excerpt": "A concise walkthrough for Alternating Digit Sum with clear approach, complexity, and multi-language implementation templates.",
+      "slug": "guess-number-higher-or-lower-ii-solution-notes",
+      "title": "Guess Number Higher or Lower II: Pattern and Complexity Walkthrough",
+      "excerpt": "A concise walkthrough for Guess Number Higher or Lower II with clear approach, complexity, and multi-language implementation templates.",
       "publishedAt": "",
       "readTimeMinutes": 3,
       "categories": [
@@ -2410,26 +2418,25 @@
         "leetcode"
       ],
       "sourcePlatform": "leetcode",
-      "sourceTitle": "Alternating Digit Sum",
-      "sourceUrl": "https://leetcode.com/problems/alternating-digit-sum/",
-      "difficulty": "Easy",
-      "problemInMyWords": "In my own words, this problem asks me to solve Alternating Digit Sum with a correct and efficient strategy while handling edge cases cleanly. I explicitly restate input-output intent to avoid ambiguity before coding.",
+      "sourceTitle": "Guess Number Higher or Lower II",
+      "sourceUrl": "https://leetcode.com/problems/guess-number-higher-or-lower-ii/",
+      "difficulty": "Medium",
+      "problemInMyWords": "In my own words, this problem asks me to solve Guess Number Higher or Lower II with a correct and efficient strategy while handling edge cases cleanly.",
       "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion. I also note one brute-force baseline first, then explain the optimized path.",
       "complexity": {
         "time": "O(n)",
-        "space": "O(n) (can vary with chosen structure)"
+        "space": "O(n)"
       },
       "keyPoints": [
         "Clarify constraints and expected output before coding.",
         "Pick a data structure that minimizes repeated computation.",
         "Validate with edge cases and explain complexity tradeoffs.",
-        "Start from a baseline idea and clearly explain why optimization is needed.",
-        "Call out tradeoffs and memory behavior in addition to time complexity."
+        "Start from a baseline idea and clearly explain why optimization is needed."
       ],
       "implementations": {
-        "typescript": "// TypeScript template for Alternating Digit Sum\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-        "python": "# Python template for Alternating Digit Sum\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-        "cpp": "// C++ template for Alternating Digit Sum\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
+        "typescript": "// TypeScript template for Guess Number Higher or Lower II\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
+        "python": "# Python template for Guess Number Higher or Lower II\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
+        "cpp": "// C++ template for Guess Number Higher or Lower II\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
       }
     }
   }
