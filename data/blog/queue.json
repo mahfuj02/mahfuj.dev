@@ -2163,40 +2163,6 @@
       }
     },
     {
-      "problemKey": "leetcode:1669",
-      "post": {
-        "slug": "minimum-cost-to-cut-a-stick-solution-notes",
-        "title": "Minimum Cost to Cut a Stick: Pattern and Complexity Walkthrough",
-        "excerpt": "A concise walkthrough for Minimum Cost to Cut a Stick with clear approach, complexity, and multi-language implementation templates.",
-        "publishedAt": "",
-        "readTimeMinutes": 3,
-        "categories": [
-          "algorithms",
-          "leetcode"
-        ],
-        "sourcePlatform": "leetcode",
-        "sourceTitle": "Minimum Cost to Cut a Stick",
-        "sourceUrl": "https://leetcode.com/problems/minimum-cost-to-cut-a-stick/",
-        "difficulty": "Hard",
-        "problemInMyWords": "In my own words, this problem asks me to solve Minimum Cost to Cut a Stick with a correct and efficient strategy while handling edge cases cleanly.",
-        "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion.",
-        "complexity": {
-          "time": "O(n)",
-          "space": "O(n)"
-        },
-        "keyPoints": [
-          "Clarify constraints and expected output before coding.",
-          "Pick a data structure that minimizes repeated computation.",
-          "Validate with edge cases and explain complexity tradeoffs."
-        ],
-        "implementations": {
-          "typescript": "// TypeScript template for Minimum Cost to Cut a Stick\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-          "python": "# Python template for Minimum Cost to Cut a Stick\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-          "cpp": "// C++ template for Minimum Cost to Cut a Stick\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
-        }
-      }
-    },
-    {
       "problemKey": "leetcode:3523",
       "post": {
         "slug": "find-the-power-of-k-size-subarrays-ii-solution-notes",

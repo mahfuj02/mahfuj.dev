@@ -2402,15 +2402,23 @@
       "stage": 2,
       "commitsToday": 2,
       "updatedAt": "2026-12-25T21:19:06.309Z"
+    },
+    "2026-12-26": {
+      "problemKey": "leetcode:1669",
+      "slug": "minimum-cost-to-cut-a-stick-solution-notes",
+      "sourceTitle": "Minimum Cost to Cut a Stick",
+      "stage": 1,
+      "commitsToday": 1,
+      "updatedAt": "2026-12-26T14:54:05.120Z"
     }
   },
   "activeDraft": {
-    "date": "2026-12-25",
-    "problemKey": "leetcode:375",
+    "date": "2026-12-26",
+    "problemKey": "leetcode:1669",
     "post": {
-      "slug": "guess-number-higher-or-lower-ii-solution-notes",
-      "title": "Guess Number Higher or Lower II: Pattern and Complexity Walkthrough",
-      "excerpt": "A concise walkthrough for Guess Number Higher or Lower II with clear approach, complexity, and multi-language implementation templates.",
+      "slug": "minimum-cost-to-cut-a-stick-solution-notes",
+      "title": "Minimum Cost to Cut a Stick: Pattern and Complexity Walkthrough",
+      "excerpt": "A concise walkthrough for Minimum Cost to Cut a Stick with clear approach, complexity, and multi-language implementation templates.",
       "publishedAt": "",
       "readTimeMinutes": 3,
       "categories": [
@@ -2418,26 +2426,25 @@
         "leetcode"
       ],
       "sourcePlatform": "leetcode",
-      "sourceTitle": "Guess Number Higher or Lower II",
-      "sourceUrl": "https://leetcode.com/problems/guess-number-higher-or-lower-ii/",
-      "difficulty": "Medium",
-      "problemInMyWords": "In my own words, this problem asks me to solve Guess Number Higher or Lower II with a correct and efficient strategy while handling edge cases cleanly. I explicitly restate input-output intent to avoid ambiguity before coding.",
+      "sourceTitle": "Minimum Cost to Cut a Stick",
+      "sourceUrl": "https://leetcode.com/problems/minimum-cost-to-cut-a-stick/",
+      "difficulty": "Hard",
+      "problemInMyWords": "In my own words, this problem asks me to solve Minimum Cost to Cut a Stick with a correct and efficient strategy while handling edge cases cleanly.",
       "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion. I also note one brute-force baseline first, then explain the optimized path.",
       "complexity": {
         "time": "O(n)",
-        "space": "O(n) (can vary with chosen structure)"
+        "space": "O(n)"
       },
       "keyPoints": [
         "Clarify constraints and expected output before coding.",
         "Pick a data structure that minimizes repeated computation.",
         "Validate with edge cases and explain complexity tradeoffs.",
-        "Start from a baseline idea and clearly explain why optimization is needed.",
-        "Call out tradeoffs and memory behavior in addition to time complexity."
+        "Start from a baseline idea and clearly explain why optimization is needed."
       ],
       "implementations": {
-        "typescript": "// TypeScript template for Guess Number Higher or Lower II\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-        "python": "# Python template for Guess Number Higher or Lower II\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-        "cpp": "// C++ template for Guess Number Higher or Lower II\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
+        "typescript": "// TypeScript template for Minimum Cost to Cut a Stick\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
+        "python": "# Python template for Minimum Cost to Cut a Stick\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
+        "cpp": "// C++ template for Minimum Cost to Cut a Stick\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
       }
     }
   }
