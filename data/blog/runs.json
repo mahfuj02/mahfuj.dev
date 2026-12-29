@@ -2420,15 +2420,23 @@
       "stage": 1,
       "commitsToday": 1,
       "updatedAt": "2026-12-27T20:39:51.110Z"
+    },
+    "2026-12-29": {
+      "problemKey": "leetcode:1927",
+      "slug": "maximum-ascending-subarray-sum-solution-notes",
+      "sourceTitle": "Maximum Ascending Subarray Sum",
+      "stage": 1,
+      "commitsToday": 1,
+      "updatedAt": "2026-12-29T02:57:30.638Z"
     }
   },
   "activeDraft": {
-    "date": "2026-12-27",
-    "problemKey": "leetcode:654",
+    "date": "2026-12-29",
+    "problemKey": "leetcode:1927",
     "post": {
-      "slug": "maximum-binary-tree-solution-notes",
-      "title": "Maximum Binary Tree: Pattern and Complexity Walkthrough",
-      "excerpt": "A concise walkthrough for Maximum Binary Tree with clear approach, complexity, and multi-language implementation templates.",
+      "slug": "maximum-ascending-subarray-sum-solution-notes",
+      "title": "Maximum Ascending Subarray Sum: Pattern and Complexity Walkthrough",
+      "excerpt": "A concise walkthrough for Maximum Ascending Subarray Sum with clear approach, complexity, and multi-language implementation templates.",
       "publishedAt": "",
       "readTimeMinutes": 3,
       "categories": [
@@ -2437,10 +2445,10 @@
         "data-structures"
       ],
       "sourcePlatform": "leetcode",
-      "sourceTitle": "Maximum Binary Tree",
-      "sourceUrl": "https://leetcode.com/problems/maximum-binary-tree/",
-      "difficulty": "Medium",
-      "problemInMyWords": "In my own words, this problem asks me to solve Maximum Binary Tree with a correct and efficient strategy while handling edge cases cleanly.",
+      "sourceTitle": "Maximum Ascending Subarray Sum",
+      "sourceUrl": "https://leetcode.com/problems/maximum-ascending-subarray-sum/",
+      "difficulty": "Easy",
+      "problemInMyWords": "In my own words, this problem asks me to solve Maximum Ascending Subarray Sum with a correct and efficient strategy while handling edge cases cleanly.",
       "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion. I also note one brute-force baseline first, then explain the optimized path.",
       "complexity": {
         "time": "O(n)",
@@ -2453,9 +2461,9 @@
         "Start from a baseline idea and clearly explain why optimization is needed."
       ],
       "implementations": {
-        "typescript": "// TypeScript template for Maximum Binary Tree\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-        "python": "# Python template for Maximum Binary Tree\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-        "cpp": "// C++ template for Maximum Binary Tree\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
+        "typescript": "// TypeScript template for Maximum Ascending Subarray Sum\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
+        "python": "# Python template for Maximum Ascending Subarray Sum\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
+        "cpp": "// C++ template for Maximum Ascending Subarray Sum\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
       }
     }
   }
