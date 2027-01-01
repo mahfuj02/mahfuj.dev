@@ -2438,42 +2438,50 @@
       "stage": 2,
       "commitsToday": 2,
       "updatedAt": "2026-12-30T22:04:37.451Z"
+    },
+    "2027-01-01": {
+      "problemKey": "leetcode:33",
+      "slug": "search-in-rotated-sorted-array-solution-notes",
+      "sourceTitle": "Search in Rotated Sorted Array",
+      "stage": 1,
+      "commitsToday": 1,
+      "updatedAt": "2027-01-01T12:47:28.201Z"
     }
   },
   "activeDraft": {
-    "date": "2026-12-30",
-    "problemKey": "leetcode:4303",
+    "date": "2027-01-01",
+    "problemKey": "leetcode:33",
     "post": {
-      "slug": "count-k-th-roots-in-a-range-solution-notes",
-      "title": "Count K-th Roots in a Range: Pattern and Complexity Walkthrough",
-      "excerpt": "A concise walkthrough for Count K-th Roots in a Range with clear approach, complexity, and multi-language implementation templates.",
+      "slug": "search-in-rotated-sorted-array-solution-notes",
+      "title": "Search in Rotated Sorted Array: Pattern and Complexity Walkthrough",
+      "excerpt": "A concise walkthrough for Search in Rotated Sorted Array with clear approach, complexity, and multi-language implementation templates.",
       "publishedAt": "",
       "readTimeMinutes": 3,
       "categories": [
         "algorithms",
-        "leetcode"
+        "leetcode",
+        "data-structures"
       ],
       "sourcePlatform": "leetcode",
-      "sourceTitle": "Count K-th Roots in a Range",
-      "sourceUrl": "https://leetcode.com/problems/count-k-th-roots-in-a-range/",
+      "sourceTitle": "Search in Rotated Sorted Array",
+      "sourceUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
       "difficulty": "Medium",
-      "problemInMyWords": "In my own words, this problem asks me to solve Count K-th Roots in a Range with a correct and efficient strategy while handling edge cases cleanly. I explicitly restate input-output intent to avoid ambiguity before coding.",
+      "problemInMyWords": "In my own words, this problem asks me to solve Search in Rotated Sorted Array with a correct and efficient strategy while handling edge cases cleanly.",
       "approach": "I focus on choosing the right data structure and reducing repeated work. I validate complexity, edge cases, and produce maintainable code for interview discussion. I also note one brute-force baseline first, then explain the optimized path.",
       "complexity": {
         "time": "O(n)",
-        "space": "O(n) (can vary with chosen structure)"
+        "space": "O(n)"
       },
       "keyPoints": [
         "Clarify constraints and expected output before coding.",
         "Pick a data structure that minimizes repeated computation.",
         "Validate with edge cases and explain complexity tradeoffs.",
-        "Start from a baseline idea and clearly explain why optimization is needed.",
-        "Call out tradeoffs and memory behavior in addition to time complexity."
+        "Start from a baseline idea and clearly explain why optimization is needed."
       ],
       "implementations": {
-        "typescript": "// TypeScript template for Count K-th Roots in a Range\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
-        "python": "# Python template for Count K-th Roots in a Range\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
-        "cpp": "// C++ template for Count K-th Roots in a Range\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
+        "typescript": "// TypeScript template for Search in Rotated Sorted Array\nfunction solve(input: unknown): unknown {\n  // TODO: implement final logic\n  return input;\n}",
+        "python": "# Python template for Search in Rotated Sorted Array\ndef solve(input_data):\n    # TODO: implement final logic\n    return input_data",
+        "cpp": "// C++ template for Search in Rotated Sorted Array\n#include <bits/stdc++.h>\nusing namespace std;\n\nauto solve(auto input) {\n  // TODO: implement final logic\n  return input;\n}"
       }
     }
   }
